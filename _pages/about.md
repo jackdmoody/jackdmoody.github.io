@@ -177,7 +177,7 @@ body{ padding-top:0 !important; }
       <a href="#publications">Publications</a>
       <a href="#projects">Projects</a>
       <a href="#news">News</a>
-      <a href="/cv/">CV</a>
+      <a href="#service">Service</a>
     </nav>
     <div class="jm-toy">
       <span>Click me (for fun)</span>
@@ -202,8 +202,7 @@ body{ padding-top:0 !important; }
           <a href="mailto:jackdmoody@pm.me">Email</a><span class="dot">•</span>
           <a href="https://scholar.google.com/citations?user=KzcqBo8AAAAJ">Google Scholar</a><span class="dot">•</span>
           <a href="https://github.com/jackdmoody">GitHub</a><span class="dot">•</span>
-          <a href="https://www.linkedin.com/in/jack-moody">LinkedIn</a><span class="dot">•</span>
-          <a href="/cv/">CV</a>
+          <a href="https://www.linkedin.com/in/jack-moody">LinkedIn</a>
         </div>
       </div>
     </div>
@@ -323,6 +322,14 @@ body{ padding-top:0 !important; }
       <li><span class="y">2024</span><span>Received the Order of the Sphinx Award for contributions to intelligence work in the cyber domain.</span></li>
       <li><span class="y">2021</span><span>Featured in a <a href="https://www.umass.edu/natural-sciences/stories/jack-moody-21">UMass College of Natural Sciences graduate profile</a>.</span></li>
       <li><span class="y">2020</span><span>Op-ed in <em>APS News</em>: <a href="https://www.aps.org/archives/publications/apsnews/202006/backpage.cfm">Staying Motivated and Productive During COVID-19 as an Undergraduate Student</a>.</span></li>
+    </ul>
+  </section>
+
+  <section id="service">
+    <h2>Professional Service</h2>
+    <ul class="jm-news">
+      <li><span class="y">2027</span><span>Reviewer, <a href="https://eigtrust.acm.org/trust2027/">ACM TRUST 2027</a></span></li>
+      <li><span class="y">2027</span><span>Reviewer, <a href="https://embodied-meta-alignment.pages.dev/">Embodied AI Meta-alignment Workshop, AAAI-27</a></span></li>
     </ul>
   </section>
 
