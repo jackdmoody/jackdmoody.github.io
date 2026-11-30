@@ -57,4 +57,12 @@ layout: single
       <li><span class="jm-yr">2020</span><span>Minuteman Scholarship Award — UMass ROTC</span></li>
     </ul>
   </div>
+
+  <div class="jm-secblock">
+    <span class="jm-eyebrow">Professional Service</span>
+    <ul class="jm-snapshot">
+      <li><span class="jm-yr">2027</span><span>Reviewer — <a href="https://eigtrust.acm.org/trust2027/">ACM TRUST 2027</a></span></li>
+      <li><span class="jm-yr">2027</span><span>Reviewer — <a href="https://embodied-meta-alignment.pages.dev/">Embodied AI Meta-alignment Workshop, AAAI-27</a></span></li>
+    </ul>
+  </div>
 </div>
